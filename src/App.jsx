@@ -107,6 +107,18 @@ const STACK_WORDS = [
   "Dataset preparation",
   "Unit testing",
   "Agile/Scrum",
+  "PHP",
+  "SQL",
+  "PyTorch",
+  "PaddleOCR",
+  "EasyOCR",
+  "LangChain",
+  "Claude API",
+  "pytest",
+  "GitHub Actions",
+  "GitLab CI",
+  "Docker Compose",
+  "Huawei OBS",
 ];
 
 // How a customer question becomes an answer: the customer-inquiry journey of the AI Worker
@@ -143,13 +155,14 @@ const EXPERIENCE = [
     summary:
       "Cross-functional role spanning mobile, full-stack, and AI / computer-vision development.",
     bullets: [
-      "Maintained a production React Native app at 80% test coverage under a zero-bug policy, clearing SonarQube issues.",
-      "Increased test coverage to 80% across a React + NestJS monolith (frontend and backend).",
+      "Maintained a production React Native app at 80%+ test coverage under a zero-bug policy, clearing SonarQube issues.",
+      "Increased test coverage to 80%+ across a React + NestJS monolith (frontend and backend).",
       "Led a large-scale Flutter 2.8 → 3.7 migration across the application's codebase and dependencies.",
       "Trained a YOLOv10m object detector on a large custom image dataset, achieving high detection accuracy.",
       "Built a FastAPI inference service feeding a web client that verifies detections against transaction data and auto-fills forms.",
-      "Added OCR + TrOCR text extraction (printed and handwritten); further detection capabilities in active development.",
-      "Containerised with Docker; deployed on a Linux server.",
+      "Added OCR + TrOCR text extraction (printed and handwritten), and researched serial-number reading on about 9,000 field photos.",
+      "Added the AI features to the PHP web app: queue and concurrency control, a progress overlay, a result window and error handling.",
+      "Containerised with Docker and deployed on a Linux server, with MinIO and Huawei OBS for data storage.",
     ],
   },
   {
@@ -2298,7 +2311,9 @@ function AiWorkerCaseStudy() {
     <div className="p-5 sm:p-6 space-y-5">
       <p className="text-stone-700 leading-relaxed max-w-2xl">
         The model proposes; application rules decide whether it may answer on its
-        own, needs staff approval, or must hand off to a person.
+        own, needs staff approval, or must hand off to a person. A person approves
+        new knowledge before it becomes searchable, and each task is routed to its
+        own model within a budget.
       </p>
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-3">

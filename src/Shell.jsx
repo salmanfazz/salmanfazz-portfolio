@@ -460,7 +460,7 @@ function Projects({ projects, onOpen }) {
       <div className="wrap">
         <div className="section-head">
           <h2 id="projects-h">
-            Engineering projects you can open. <span className="muted">Each is an illustration of work under NDA.</span>
+            Engineering projects you can open. <span className="muted">Illustrated walkthroughs of work and personal projects.</span>
           </h2>
         </div>
         <div className="grid">
