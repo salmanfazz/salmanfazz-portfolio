@@ -12,6 +12,17 @@
     "markUrl": "https://www.android.com/"
   },
   {
+    "file": "claude.svg",
+    "icon": "claude",
+    "name": "Claude",
+    "kind": "mono",
+    "source": "simple-icons@16.0.0",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true
+  },
+  {
     "file": "cloudflare.svg",
     "icon": "logos:cloudflare-icon",
     "name": "Cloudflare",
@@ -84,6 +95,28 @@
     "markUrl": "https://git-scm.com/"
   },
   {
+    "file": "githubactions.svg",
+    "icon": "githubactions",
+    "name": "GitHub Actions",
+    "kind": "colour",
+    "source": "copied from public/portfolio-illustrations (logo set credited there)",
+    "author": "gilbarbara/logos, Simple Icons or vscode-icons contributors",
+    "licence": "CC0-1.0 or MIT (vscode-icons)",
+    "url": "https://github.com/vscode-icons/vscode-icons",
+    "trademark": true
+  },
+  {
+    "file": "langchain.svg",
+    "icon": "langchain",
+    "name": "LangChain",
+    "kind": "mono",
+    "source": "simple-icons@16.0.0",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true
+  },
+  {
     "file": "langgraph.svg",
     "icon": "si:langgraph",
     "name": "LangGraph",
@@ -95,6 +128,17 @@
     "trademark": true,
     "colour": "one-colour fallback in the brand hex",
     "note": "the bird-and-graph mark of version 16.0.0, asked for by the site owner; the kit pins 16.30.0, which carries the later mark"
+  },
+  {
+    "file": "minio.svg",
+    "icon": "minio",
+    "name": "MinIO",
+    "kind": "colour",
+    "source": "copied from public/portfolio-illustrations (logo set credited there)",
+    "author": "gilbarbara/logos, Simple Icons or vscode-icons contributors",
+    "licence": "CC0-1.0 or MIT (vscode-icons)",
+    "url": "https://github.com/vscode-icons/vscode-icons",
+    "trademark": true
   },
   {
     "file": "nestjs.svg",
@@ -133,6 +177,28 @@
     "markUrl": "https://opencv.org/"
   },
   {
+    "file": "openrouter.svg",
+    "icon": "openrouter",
+    "name": "OpenRouter",
+    "kind": "colour",
+    "source": "copied from public/portfolio-illustrations (logo set credited there)",
+    "author": "gilbarbara/logos, Simple Icons or vscode-icons contributors",
+    "licence": "CC0-1.0 or MIT (vscode-icons)",
+    "url": "https://github.com/vscode-icons/vscode-icons",
+    "trademark": true
+  },
+  {
+    "file": "php.svg",
+    "icon": "php",
+    "name": "PHP",
+    "kind": "colour",
+    "source": "copied from public/portfolio-illustrations (logo set credited there)",
+    "author": "gilbarbara/logos, Simple Icons or vscode-icons contributors",
+    "licence": "CC0-1.0 or MIT (vscode-icons)",
+    "url": "https://github.com/vscode-icons/vscode-icons",
+    "trademark": true
+  },
+  {
     "file": "playwright.svg",
     "icon": "logos:playwright",
     "name": "Playwright",
@@ -169,6 +235,17 @@
     "markUrl": "https://pydantic.dev"
   },
   {
+    "file": "pytest.svg",
+    "icon": "pytest",
+    "name": "pytest",
+    "kind": "colour",
+    "source": "copied from public/portfolio-illustrations (logo set credited there)",
+    "author": "gilbarbara/logos, Simple Icons or vscode-icons contributors",
+    "licence": "CC0-1.0 or MIT (vscode-icons)",
+    "url": "https://github.com/vscode-icons/vscode-icons",
+    "trademark": true
+  },
+  {
     "file": "python.svg",
     "icon": "logos:python",
     "name": "Python",
@@ -179,6 +256,17 @@
     "url": "https://github.com/gilbarbara/logos",
     "trademark": true,
     "markUrl": "https://www.python.org/"
+  },
+  {
+    "file": "pytorch.svg",
+    "icon": "pytorch",
+    "name": "PyTorch",
+    "kind": "mono",
+    "source": "simple-icons@16.0.0",
+    "author": "Simple Icons Collaborators",
+    "licence": "CC0-1.0",
+    "url": "https://github.com/simple-icons/simple-icons",
+    "trademark": true
   },
   {
     "file": "react.svg",

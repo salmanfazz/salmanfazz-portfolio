@@ -56,9 +56,10 @@ const IDENTITY = {
   whatsappUrl: "https://wa.me/6289649799600",
 };
 
-// The twenty-four tools shown with their real marks, eight to a row (files in public/assets/icons;
+// The thirty-two tools shown with their real marks, eight to a row (files in public/assets/icons;
 // w and h are each file's own proportions, so the browser reserves its box before it loads).
-// Row one is AI and backend, row two web and mobile, row three testing and operations.
+// Row one is AI and backend, row two web and mobile, row three testing and operations,
+// row four models, storage and pipelines.
 const STACK_TOOLS = [
   { name: "Python", icon: "python", w: 40, h: 40, area: "AI and vision" },
   { name: "OpenCV", icon: "opencv", w: 32, h: 40, shape: "ic-tall", area: "Computer vision" },
@@ -84,6 +85,14 @@ const STACK_TOOLS = [
   { name: "Git", icon: "git", w: 40, h: 40, area: "DevOps" },
   { name: "Docker", icon: "docker", w: 40, h: 29, shape: "ic-land", area: "DevOps" },
   { name: "Cloudflare", icon: "cloudflare", w: 40, h: 18, shape: "ic-land", area: "Tunnel" },
+  { name: "PyTorch", icon: "pytorch", w: 40, h: 40, area: "Machine learning" },
+  { name: "LangChain", icon: "langchain", w: 40, h: 40, area: "Agents" },
+  { name: "Claude API", icon: "claude", w: 40, h: 40, area: "LLM" },
+  { name: "OpenRouter", icon: "openrouter", w: 40, h: 28, shape: "ic-land", area: "LLM gateway" },
+  { name: "PHP", icon: "php", w: 40, h: 40, area: "Web" },
+  { name: "MinIO", icon: "minio", w: 21, h: 40, shape: "ic-tall", area: "Object storage" },
+  { name: "pytest", icon: "pytest", w: 40, h: 40, area: "Unit tests" },
+  { name: "GitHub Actions", icon: "githubactions", w: 40, h: 40, area: "CI/CD" },
 ];
 
 // Tools, skills and methods that have no real logo to show: the "Also in the stack" line. Every
@@ -95,27 +104,19 @@ const STACK_WORDS = [
   "YOLO OBB",
   "RAG",
   "LiteLLM",
-  "OpenRouter",
   "FastEmbed",
   "Tool calling",
   "Agentic AI",
   "pgvector",
-  "MinIO",
   "React Native",
   "REST API",
   "Linux",
   "Dataset preparation",
   "Unit testing",
   "Agile/Scrum",
-  "PHP",
   "SQL",
-  "PyTorch",
   "PaddleOCR",
   "EasyOCR",
-  "LangChain",
-  "Claude API",
-  "pytest",
-  "GitHub Actions",
   "GitLab CI",
   "Docker Compose",
   "Huawei OBS",
