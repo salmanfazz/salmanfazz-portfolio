@@ -2201,10 +2201,10 @@ function AiDetectionResults() {
           ))}
         </div>
         <p className="mt-2 text-xs text-stone-600 leading-relaxed max-w-3xl">
-          The extraction and matching changes are shipped. These figures come from offline
-          simulation, so the changes still need the same evaluation in production as the detectors.
-          The larger fix is upstream: store the identifier as structured fields, standardise the
-          printed label, and check the photo when it is taken.
+          These figures come from simulation and testing on the current dataset: the identifiers read
+          from the existing photos were checked against the database. The changes still need to be
+          deployed and evaluated in production. The larger fix is upstream: store the identifier as
+          structured fields, standardise the printed label, and check the photo when it is taken.
         </p>
       </div>
 
